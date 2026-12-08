@@ -20,9 +20,9 @@ env:
   # renovate: datasource=github-releases depName=gitleaks/gitleaks extractVersion=^v(?<version>.*)$
   GITLEAKS_VERSION: "8.30.1"
   # renovate: datasource=github-releases depName=koalaman/shellcheck extractVersion=^v(?<version>.*)$
-  SHELLCHECK_VERSION: "0.11.0"
+  SHELLCHECK_VERSION: "0.12.0"
   # renovate: datasource=pypi depName=flake8
-  FLAKE8_VERSION: "7.3.0"
+  FLAKE8_VERSION: "7.5.0"
 
 jobs:
   pre-commit:
